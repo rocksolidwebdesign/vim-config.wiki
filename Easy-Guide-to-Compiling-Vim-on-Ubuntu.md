@@ -62,6 +62,8 @@ make linux
 sudo make install
 ```
 
+# Compile and Install
+
 Download the vim source and compile.
 
 ```bash

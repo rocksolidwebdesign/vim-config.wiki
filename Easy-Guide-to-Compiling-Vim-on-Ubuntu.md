@@ -93,7 +93,7 @@ make distclean && ./configure \
 make && sudo make install
 ```
 
-NOTE If you would like to customize the configure command you may list all available options with:
+If you wish to customize the above options you may list all available options for customization with:
 
 ```
 ./configure --help

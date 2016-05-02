@@ -1,8 +1,8 @@
-# Compiling on Ubuntu
-
 You will probably need to compile vim yourself if you want the latest version.
 
 Here are general instructions for Ubuntu 16.04 Xenial.
+
+#### Remove default vim
 
 Remove the version of vim installed by Ubuntu, if present.
 

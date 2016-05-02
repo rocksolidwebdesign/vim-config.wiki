@@ -2,6 +2,8 @@ You will probably need to compile vim yourself if you want the latest version.
 
 Here are general instructions for Ubuntu 16.04 Xenial.
 
+## Setup
+
 #### Remove default vim
 
 Remove the version of vim installed by Ubuntu, if present.
@@ -24,12 +26,6 @@ Install Racket (formerly PLT Scheme) from source for lisp scripting integration.
 
 See [https://download.racket-lang.org/](https://download.racket-lang.org/) for the latest source version.
 
-NOTE: Vim is currently incompatible with futures and places in Racke 5.x and greater. To ensure compatibility, you must build from source and disable these options.
-
-NOTE: Installing to `/usr/local` seems already compatible with the vim `./configure` script out of the box.
-
-WARNING: Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
-
 ```bash
 # compile racket from source and install in --prefix=/usr/local
 wget https://mirror.racket-lang.org/installers/6.5/racket-6.5-src.tgz
@@ -41,6 +37,12 @@ cd racket-6.5
 make
 sudo make install # this might take a very long time
 ```
+
+NOTE: Vim is currently incompatible with futures and places in Racke 5.x and greater. To ensure compatibility, you must build from source and disable these options.
+
+NOTE: Installing to `/usr/local` seems already compatible with the vim `./configure` script out of the box.
+
+WARNING: Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
 
 #### Lua scripting support
 
@@ -62,18 +64,13 @@ make linux
 sudo make install
 ```
 
-# Compile and Install
+## Compile and Install
 
 Download the vim source and compile.
 
 ```bash
-# http://vimhelp.appspot.com/various.txt.html#%2Bfeature-list
 git clone https://github.com/vim/vim.git
 cd vim
-# git pull # update to the latest version if you had the repo cloned already
-# ./configure --help # get a list of available options if you want to customize this
-
-## CONFIGURE COMMAND
 make distclean && ./configure \
     --prefix=/usr \
     --with-features=huge \
@@ -89,4 +86,10 @@ make distclean && ./configure \
     --enable-mzschemeinterp
 
 make && sudo make install
+```
+
+NOTE If you would like to customize the configure command you may list all available options with:
+
+```
+./configure --help
 ```

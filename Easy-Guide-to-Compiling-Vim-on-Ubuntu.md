@@ -1,6 +1,6 @@
 If you are using Ubuntu, you will probably need to compile vim yourself if you want the latest version and wide scripting support.
 
-Here are instructions for Ubuntu 16.04 Xenial. These instructions should mostly work on other flavors and versions like Mint or 14.04 Trusty.
+These instructions are for Ubuntu 16.04 Xenial.
 
 ## Setup
 

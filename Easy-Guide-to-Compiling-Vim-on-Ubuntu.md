@@ -20,6 +20,26 @@ Install dependencies for Python, Perl, Ruby and tcl scripting.
 sudo apt-get install libgtk-3-dev cscope python libpython-dev libpython3-dev python3 perl libperl-dev tcl tcl-dev tk tk-dev ruby ruby-dev
 ```
 
+#### Lua scripting support
+
+Required for plugins like `Neocomplete`.
+
+Install LUA from source.
+
+Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
+
+NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
+
+NOTE: The `./configure` script only appears to work when **NOT** using dynamically linked lua.
+
+```bash
+wget https://www.lua.org/ftp/lua-5.3.2.tar.gz
+tar -zxf lua-5.3.2.tar.gz
+cd lua-5.3.2/
+make linux
+sudo make install
+```
+
 #### Lisp scripting support
 
 Install Racket (formerly PLT Scheme) from source for lisp scripting integration.
@@ -44,27 +64,7 @@ NOTE: Installing to `/usr/local` seems already compatible with the vim `./config
 
 WARNING: Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
 
-#### Lua scripting support
-
-Required for plugins like `Neocomplete`.
-
-Install LUA from source.
-
-Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
-
-NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
-
-NOTE: The `./configure` script only appears to work when **NOT** using dynamically linked lua.
-
-```bash
-wget https://www.lua.org/ftp/lua-5.3.2.tar.gz
-tar -zxf lua-5.3.2.tar.gz
-cd lua-5.3.2/
-make linux
-sudo make install
-```
-
-## Compile and Install
+## Build and Install Vim
 
 Download the vim source and compile.
 

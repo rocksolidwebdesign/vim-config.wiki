@@ -24,7 +24,7 @@ sudo apt-get install libgtk-3-dev cscope python libpython-dev libpython3-dev pyt
 
 Required for plugins like `Neocomplete`.
 
-Install LUA from source.
+Install Lua from source.
 
 Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
 

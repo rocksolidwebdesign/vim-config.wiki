@@ -34,7 +34,7 @@ sudo make install
 
 Required for plugins like `Neocomplete`.
 
-Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
+Detailed instructions: [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
 
 NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
 
@@ -50,17 +50,24 @@ wget https://mirror.racket-lang.org/installers/6.5/racket-6.5-src.tgz
 tar -zxf racket-6.5-src.tgz
 cd racket-6.5
 
-# recommended configure options if only using for vim integration
-./configure --disable-futures --disable-places --disable-docs --disable-gracket --prefix=/usr/local
+# recommended configuration if only using Racket for
+# vim integration to help reduce install time
+./configure \
+    --disable-futures \
+    --disable-places \
+    --disable-docs \
+    --disable-gracket \
+    --prefix=/usr/local
+
 make
-sudo make install # this might take a very long time
+sudo make install # WARNING: this may require a significant amount of time
 ```
 
 See [https://download.racket-lang.org/](https://download.racket-lang.org/) for the latest source version.
 
-NOTE: Vim is currently incompatible with futures and places in Racket 5.x and greater. To ensure compatibility with vim, you should build from source and disable these options.
+Futures and places must be disabled for compatibility with vim.
 
-**WARNING:** Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
+The docs and GUI may be built if desired, but it may take a very long time.
 
 ## Build and Install Vim
 

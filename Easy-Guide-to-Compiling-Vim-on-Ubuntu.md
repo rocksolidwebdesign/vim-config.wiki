@@ -45,7 +45,6 @@ NOTE: The `./configure` script only appears to work when **NOT** using dynamical
 Install Racket (formerly PLT Scheme) from source for lisp scripting integration.
 
 ```bash
-# compile racket from source and install in --prefix=/usr/local
 wget https://mirror.racket-lang.org/installers/6.5/racket-6.5-src.tgz
 tar -zxf racket-6.5-src.tgz
 cd racket-6.5

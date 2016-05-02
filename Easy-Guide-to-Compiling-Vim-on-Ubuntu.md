@@ -1,5 +1,3 @@
-If you are using Ubuntu, you will probably need to compile vim yourself if you want the latest version and wide scripting support.
-
 These instructions are for Ubuntu 16.04 Xenial.
 
 ## Setup

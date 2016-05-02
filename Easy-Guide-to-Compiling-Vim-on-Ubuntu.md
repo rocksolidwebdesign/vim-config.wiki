@@ -22,8 +22,6 @@ sudo apt-get install libgtk-3-dev cscope python libpython-dev libpython3-dev pyt
 
 #### Lua scripting support
 
-Required for plugins like `Neocomplete`.
-
 Install Lua from source.
 
 ```bash
@@ -34,6 +32,8 @@ make linux
 sudo make install
 ```
 
+Required for plugins like `Neocomplete`.
+
 Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
 
 NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
@@ -43,8 +43,6 @@ NOTE: The `./configure` script only appears to work when **NOT** using dynamical
 #### Lisp scripting support
 
 Install Racket (formerly PLT Scheme) from source for lisp scripting integration.
-
-See [https://download.racket-lang.org/](https://download.racket-lang.org/) for the latest source version.
 
 ```bash
 # compile racket from source and install in --prefix=/usr/local
@@ -58,11 +56,11 @@ make
 sudo make install # this might take a very long time
 ```
 
-NOTE: Vim is currently incompatible with futures and places in Racke 5.x and greater. To ensure compatibility, you must build from source and disable these options.
+See [https://download.racket-lang.org/](https://download.racket-lang.org/) for the latest source version.
 
-NOTE: Installing to `/usr/local` seems already compatible with the vim `./configure` script out of the box.
+NOTE: Vim is currently incompatible with futures and places in Racket 5.x and greater. To ensure compatibility with vim, you should build from source and disable these options.
 
-WARNING: Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
+**WARNING:** Compiling and installing Racket may take a *very* long time, up to 30 minutes, depending on your system speed. It is recommended to disable building of the docs and GUI unless you absolutely need them.
 
 ## Build and Install Vim
 

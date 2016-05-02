@@ -26,12 +26,6 @@ Required for plugins like `Neocomplete`.
 
 Install Lua from source.
 
-Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
-
-NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
-
-NOTE: The `./configure` script only appears to work when **NOT** using dynamically linked lua.
-
 ```bash
 wget https://www.lua.org/ftp/lua-5.3.2.tar.gz
 tar -zxf lua-5.3.2.tar.gz
@@ -39,6 +33,12 @@ cd lua-5.3.2/
 make linux
 sudo make install
 ```
+
+Detailed instructions [https://www.lua.org/manual/5.3/readme.html](https://www.lua.org/manual/5.3/readme.html)
+
+NOTE: It is recommended to **NOT** install the lua 5.3 dev libs package from ubuntu or the `./configure` script will not properly recognize the version built from source.
+
+NOTE: The `./configure` script only appears to work when **NOT** using dynamically linked lua.
 
 #### Lisp scripting support
 
